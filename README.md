@@ -30,6 +30,7 @@
 | 15 | **ZTZZ ₿** | [@ZTZZBTC](https://x.com/ZTZZBTC) | 主观做市、空头纪律与 6.7 万字《慢就是快》 | **715 / 886** + 1 长文 | [📖 进入阅读](https://suoha888.github.io/Trader-Archives/ztzzbtc/) | [📂 开源数据](https://github.com/suoha888/Trader-Archives/tree/main/ztzzbtc/data) |
 | 16 | **5块的糖** | [@17zxhold](https://x.com/17zxhold) | 小资金山寨滚仓、强庄识别、止损保命与提现守财 | **535 / 2,324** | [📖 进入阅读](https://suoha888.github.io/Trader-Archives/17zxhold/) | [📂 开源数据](https://github.com/suoha888/Trader-Archives/tree/main/17zxhold/data) |
 | 17 | **Vida · 方程式新闻** | [@Vida_BWE](https://x.com/Vida_BWE) | 新闻交易、量化套利、TG 投机之路实盘、知乎专栏与真实 K 线复盘 | **907 / 1,328** + 70 长文 | [📖 进入阅读](https://suoha888.github.io/Trader-Archives/vida_bwe/) | [📂 开源数据](https://github.com/suoha888/Trader-Archives/tree/main/vida_bwe/data) |
+| 18 | **憨巴龙王** | @dotyyds1234（已删号） | 资金费率与跨所套利、打新积分、小币庄家博弈与事件驱动 | **1,343 条** | [📖 进入阅读](https://ailin546.github.io/Trader-Archives/dotyyds1234/) | [📂 开源数据](https://github.com/ailin546/Trader-Archives/tree/main/dotyyds1234/data) |
 
 ---
 
@@ -77,6 +78,7 @@ Trader-Archives/
 ├── ztzzbtc/             # ZTZZ ₿ · 主观做市、空头纪律与 6.7 万字《慢就是快》（715 / 886 + 1 长文 · 6 卷 16 节）
 ├── 17zxhold/            # 5块的糖 · 小资金山寨滚仓、强庄识别、止损保命与提现守财（535 / 2,324 · 5 卷 11 节）
 ├── vida_bwe/            # Vida · 方程式新闻 · 新闻交易、量化套利、TG 投机之路实盘、知乎专栏与真实 K 线复盘（907 / 1,328 + 70 长文 · 6 卷 14 节）
+├── dotyyds1234/         # 憨巴龙王 · 资金费率套利、打新积分与小币博弈（1,343 条 · 6 卷 21 节 · Claude × Gemini 交叉整理）
 └── laoemo/              # 📜【单篇典藏】《老恶魔谈合约》完整典藏版在线阅读页 + 14 页高清重排版 PDF
 ```
 
